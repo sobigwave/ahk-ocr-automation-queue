@@ -1,0 +1,6 @@
+*.ahk text eol=crlf
+*.md text eol=lf
+*.txt text eol=lf
+*.exe binary
+*.png binary
+Lib/OCR.ahk -whitespace
